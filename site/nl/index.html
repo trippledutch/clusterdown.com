@@ -11,7 +11,7 @@
 <meta property="og:image:alt" content="ClusterDown-logo en slogan">
 <meta name="twitter:image" content="https://clusterdown.com/images/og-nl.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.png?v=1bd6caa1" type="image/png"><link rel="stylesheet" href="/styles/site.css?v=b93bc539"><link rel="stylesheet" href="/styles/clustertriage.css?v=f6764e54"><link rel="stylesheet" href="/styles/clustertriage-v2.css?v=ec66b1b6">
+<link rel="icon" href="/favicon.png?v=1bd6caa1" type="image/png"><link rel="stylesheet" href="/styles/site.css?v=a4dfa6ba"><link rel="stylesheet" href="/styles/clustertriage.css?v=f6764e54"><link rel="stylesheet" href="/styles/clustertriage-v2.css?v=ec66b1b6">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ClusterDown","item":"https://clusterdown.com/nl/"}]},{"@type":"WebPage","@id":"https://clusterdown.com/nl/#pagina","url":"https://clusterdown.com/nl/","name":"Gratis Cluster Triage","inLanguage":"nl-NL","isPartOf":{"@id":"https://clusterdown.com/#website"}},{"@type":"Service","name":"Cluster Triage","description":"Read-only triage van de gebeurteniskanalen van alle nodes rond het incidentvenster. U ontvangt de triagelijst: de vijf zwaarste signalen, gesorteerd op ernst.","serviceType":"Cluster Triage","url":"https://clusterdown.com/nl/","provider":{"@type":"Organization","@id":"https://clustertriage.com/#organization","name":"ClusterTriage","url":"https://clustertriage.com/"},"areaServed":{"@type":"Place","name":"Wereldwijd"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock"},"@id":"https://clusterdown.com/#triage"},{"@type":"WebSite","@id":"https://clusterdown.com/#website","url":"https://clusterdown.com/","name":"ClusterDown","publisher":{"@id":"https://clustertriage.com/#organization"},"inLanguage":["en","nl"]},{"@type":"FAQPage","@id":"https://clusterdown.com/nl/#faq","inLanguage":"nl-NL","isPartOf":{"@id":"https://clusterdown.com/#website"},"mainEntity":[{"@type":"Question","name":"Is ClusterDown echt gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Het script en de triagelijst met de vijf zwaarste signalen zijn gratis, zonder abonnement en zonder verplichtingen. Een oorzaakonderzoek of een assessment daarna is een aparte keuze."}},{"@type":"Question","name":"Wat verandert het script aan mijn cluster?","acceptedAnswer":{"@type":"Answer","text":"Niets. Het leest alleen de clusterconfiguratie en de eventkanalen van de nodes over het incidentvenster, toont eerst het plan van de run met één ja-of-neevraag, en installeert niets zonder uw toestemming. Een kopie van de zip blijft in de temp-map op uw beheerserver. Er worden geen wachtwoorden verwerkt of opgeslagen."}},{"@type":"Question","name":"Wat is het verschil met Get-ClusterLog of Test-Cluster?","acceptedAnswer":{"@type":"Answer","text":"Get-ClusterLog geeft u het ruwe log van iedere node en Test-Cluster controleert of de configuratie ondersteund is. De triagelijst leest alle nodes over het incidentvenster en sorteert de vijf zwaarste signalen op ernst, zodat u weet waar u eerst moet kijken. Zie de vergelijking."}},{"@type":"Question","name":"Welke omgevingen dekt de triage?","acceptedAnswer":{"@type":"Answer","text":"Klassieke Hyper-V-failoverclusters, Azure Stack HCI en Azure Local, met SAN (iSCSI of FC), SMB3, Storage Spaces Direct of lokale opslag."}},{"@type":"Question","name":"Wat komt er na de triagelijst?","acceptedAnswer":{"@type":"Answer","text":"Wijst de lijst op een echt probleem, dan is de volgende stap een oorzaakonderzoek. ClusterDown is de gratis, alleen-lezende triage na een storing: het sorteert de vijf zwaarste signalen en stelt geen oorzaak vast. ClusterTriage is het onafhankelijke cluster assessment, eenmalig of als jaarcyclus Assurance, dat risico's vaststelt en herstel verifieert."}}]}]}</script>
 <script>document.documentElement.setAttribute('data-js','ja')</script><!-- Google tag (gtag.js) with Consent Mode v2: everything denied until the visitor accepts; consent.js flips analytics_storage. --><script async src="https://www.googletagmanager.com/gtag/js?id=G-GT14SYKL6Y"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});gtag('js',new Date());gtag('config','G-GT14SYKL6Y',{anonymize_ip:true})</script>
 </head>
@@ -57,11 +57,11 @@
   <div class="section-head"><h2>Zo werkt het</h2></div>
   <div class="benefits">
     <div class="benefit"><div class="icon">01</div><h3>Vraag het script aan</h3>
-      <p>Vul één kort formulier in. U downloadt het script met de leeswijzer meteen.</p></div>
+      <p>Vul één kort formulier in. U downloadt het script met de leeswijzer meteen.</p><p class="kaartlink"><a href="https://portal.clustertriage.com/clusterdown/">Vraag het script aan →</a></p></div>
     <div class="benefit"><div class="icon">02</div><h3>Draai het vanaf uw beheerserver of clusternode</h3>
       <p>Het leest alleen: de clusterconfiguratie en de gebeurteniskanalen van alle nodes over het incidentvenster. Het script is gewone PowerShell: na het downloaden kunt u het nalezen voordat u het uitvoert. Het installeert niets zonder uw toestemming: ontbreekt een PowerShell-module, dan vraagt het eerst, en weigert u, dan wordt er minder gemeten. Vooraf toont het het plan van de run, met &eacute;&eacute;n ja-of-nee-vraag. Geheugendumps blijven in deze gratis variant buiten beschouwing.</p></div>
     <div class="benefit"><div class="icon">03</div><h3>Draag de uitvoer over</h3>
-      <p>U uploadt de ene versleutelde zip in uw browser. Bevestig uw e-mailadres en de uitkomst opent in uw ClusterTriage-portal.</p></div>
+      <p>Heeft de server waarop het script draait internettoegang, dan uploadt het script de versleutelde zip zelf naar de ClusterTriage-portal. Zonder internettoegang uploadt u die ene zip in uw browser. Bevestig uw e-mailadres en de uitkomst opent in uw ClusterTriage-portal.</p></div>
   </div>
   <p class="slotregel">U ontvangt de top 5 waarschijnlijke boosdoeners.</p>
 </div></section>
@@ -75,7 +75,8 @@
     <div class="verzendrij">
       <a class="btn primary" href="https://portal.clustertriage.com/clusterdown/">Start de gratis triage</a>
     </div>
-    <p class="aanvraag-noot">Het formulier opent in de ClusterTriage-portal, op onze servers in de EU (in het Engels). Geen wachtwoord: wij sturen een link naar uw werkadres.<br>
+    <p class="aanvraag-noot">Het formulier opent in de ClusterTriage-portal (Engelstalig), op onze servers in de EU.<br>
+      Geen wachtwoord: wij sturen een link naar uw werkadres.<br>
       Ligt het cluster helemaal plat? De portal laat eerst zien hoe u het terugbrengt, node voor node.<br>
       Liever iemand spreken? <a href="https://wa.me/66991461761">WhatsApp</a> of mail <a href="mailto:hans@clustertriage.com">hans@clustertriage.com</a>.
     </p>
@@ -91,7 +92,7 @@
       <p>Geen oorzaak en geen reconstructie: triage sorteert, de diagnose vraagt om dieper onderzoek. Geen rapport, geen bespreking en geen abonnement dat eraan vastzit.</p></div>
   </div>
   <p class="leesnoot"><b>Meer dan vijf gevonden?</b> De triagelijst noemt ook het totale aantal aangetroffen signalen; de vijf zwaarste staan altijd al in deze gratis lijst.</p>
-  <p class="leesnoot"><b>Hoe ziet een volledig rapport eruit?</b> <a href="https://clustertriage.com/nl/voorbeeldrapport/">Bekijk de voorbeeldrapporten →</a> Bevindingenrapport, vervolgrapport, Top 5, root cause analysis en systeemdocumentatie, van demoklanten.</p>
+  <p class="leesnoot"><b>Hoe ziet een volledig rapport eruit?</b> <a href="https://clustertriage.com/nl/voorbeeldrapport/">Bekijk de voorbeeldrapporten →</a> Bevindingenrapport, vervolgrapport, Top 5, oorzaakanalyse en systeemdocumentatie, van de twee clusters van demoklant Meridiaan Logistics B.V..</p>
 </div></section>
 
 <section class="section" id="veilig"><div class="inner">

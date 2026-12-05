@@ -11,7 +11,7 @@
 <meta property="og:image:alt" content="ClusterDown logo and tagline">
 <meta name="twitter:image" content="https://clusterdown.com/images/og-en.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.png?v=1bd6caa1" type="image/png"><link rel="stylesheet" href="/styles/site.css?v=b93bc539"><link rel="stylesheet" href="/styles/clustertriage.css?v=f6764e54"><link rel="stylesheet" href="/styles/clustertriage-v2.css?v=ec66b1b6">
+<link rel="icon" href="/favicon.png?v=1bd6caa1" type="image/png"><link rel="stylesheet" href="/styles/site.css?v=a4dfa6ba"><link rel="stylesheet" href="/styles/clustertriage.css?v=f6764e54"><link rel="stylesheet" href="/styles/clustertriage-v2.css?v=ec66b1b6">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ClusterDown","item":"https://clusterdown.com/en/"}]},{"@type":"WebPage","@id":"https://clusterdown.com/en/#page","url":"https://clusterdown.com/en/","name":"Free Cluster Triage","inLanguage":"en-GB","isPartOf":{"@id":"https://clusterdown.com/#website"}},{"@type":"Service","name":"Cluster Triage","description":"Read-only triage of the event channels of every node around the incident window. You receive the triage list: the five heaviest signals, sorted by severity.","serviceType":"Cluster Triage","url":"https://clusterdown.com/en/","provider":{"@type":"Organization","@id":"https://clustertriage.com/#organization","name":"ClusterTriage","url":"https://clustertriage.com/"},"areaServed":{"@type":"Place","name":"Worldwide"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock"},"@id":"https://clusterdown.com/#triage"},{"@type":"WebSite","@id":"https://clusterdown.com/#website","url":"https://clusterdown.com/","name":"ClusterDown","publisher":{"@id":"https://clustertriage.com/#organization"},"inLanguage":["en","nl"]},{"@type":"FAQPage","@id":"https://clusterdown.com/en/#faq","inLanguage":"en-GB","isPartOf":{"@id":"https://clusterdown.com/#website"},"mainEntity":[{"@type":"Question","name":"Is ClusterDown really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The script and the triage list with the five heaviest signals are free, without subscription and without obligation. A root-cause investigation or an assessment afterwards is a separate choice."}},{"@type":"Question","name":"What does the script change on my cluster?","acceptedAnswer":{"@type":"Answer","text":"Nothing. It only reads the cluster configuration and the event channels of the nodes over the incident window, shows the plan of the run first with one yes-or-no question, and installs nothing without your permission. A copy of the zip stays in the temp folder on your management server. No passwords are processed or stored."}},{"@type":"Question","name":"How is this different from Get-ClusterLog or Test-Cluster?","acceptedAnswer":{"@type":"Answer","text":"Get-ClusterLog gives you the raw log of each node and Test-Cluster checks whether the configuration is supported. The triage list reads all nodes over the incident window and sorts the five heaviest signals by severity, so you know where to look first. See the comparison."}},{"@type":"Question","name":"Which environments does the triage cover?","acceptedAnswer":{"@type":"Answer","text":"Classic Hyper-V failover clusters, Azure Stack HCI and Azure Local, with SAN (iSCSI or FC), SMB3, Storage Spaces Direct or local storage."}},{"@type":"Question","name":"What comes after the triage list?","acceptedAnswer":{"@type":"Answer","text":"When the list points at a real problem, the next step is a root-cause investigation. ClusterDown is the free, read-only triage after an incident: it sorts the five heaviest signals and does not determine the cause. ClusterTriage is the independent cluster assessment, once or as the yearly Assurance cycle, that diagnoses risk and verifies remediation."}}]}]}</script>
 <script>document.documentElement.setAttribute('data-js','ja')</script><!-- Google tag (gtag.js) with Consent Mode v2: everything denied until the visitor accepts; consent.js flips analytics_storage. --><script async src="https://www.googletagmanager.com/gtag/js?id=G-GT14SYKL6Y"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});gtag('js',new Date());gtag('config','G-GT14SYKL6Y',{anonymize_ip:true})</script>
 </head>
@@ -57,11 +57,11 @@
   <div class="section-head"><h2>How it works</h2></div>
   <div class="benefits">
     <div class="benefit"><div class="icon">01</div><h3>Request the script</h3>
-      <p>Fill in one short form. You download the script with its instructions straight away.</p></div>
+      <p>Fill in one short form. You download the script with its instructions straight away.</p><p class="kaartlink"><a href="https://portal.clustertriage.com/clusterdown/">Request the script →</a></p></div>
     <div class="benefit"><div class="icon">02</div><h3>Run it from your management server or cluster node</h3>
       <p>It only reads: the cluster configuration and the event channels of all nodes over the incident window. The script is plain PowerShell: after downloading you can read it before you run it. It installs nothing without your permission: where a PowerShell module is missing it asks first, and if you decline, less is measured. It first shows the plan of the run, with one yes-or-no question. Memory dumps stay out of scope in this free variant.</p></div>
     <div class="benefit"><div class="icon">03</div><h3>Hand over the output</h3>
-      <p>You upload the one encrypted zip it leaves in your browser. Confirm your e-mail address and the result opens in your ClusterTriage portal.</p></div>
+      <p>When the server that runs the script has Internet access, the script uploads its encrypted zip to the ClusterTriage portal by itself. Without Internet access you upload that one zip in your browser. Confirm your e-mail address and the result opens in your ClusterTriage portal.</p></div>
   </div>
   <p class="slotregel">You receive the top-5 likely culprits.</p>
 </div></section>
@@ -75,7 +75,8 @@
     <div class="verzendrij">
       <a class="btn primary" href="https://portal.clustertriage.com/clusterdown/">Start the free triage</a>
     </div>
-    <p class="aanvraag-noot">The form opens in the ClusterTriage portal, on our servers in the EU. No password: we send a link to your work address.<br>
+    <p class="aanvraag-noot">The form opens in the ClusterTriage portal, on our servers in the EU.<br>
+      No password: we send a link to your work address.<br>
       Is the cluster completely down? The portal first shows how to bring it back, one node at a time.<br>
       Rather talk to someone? <a href="https://wa.me/66991461761">WhatsApp</a> or e-mail <a href="mailto:hans@clustertriage.com">hans@clustertriage.com</a>.
     </p>
@@ -91,7 +92,7 @@
       <p>No cause and no reconstruction: triage sorts, the diagnosis takes deeper investigation. No report, no review session, and no subscription attached.</p></div>
   </div>
   <p class="leesnoot"><b>More than five found?</b> The triage list also states the total number of signals found; the five heaviest are always in this free list.</p>
-  <p class="leesnoot"><b>What does a full report look like?</b> <a href="https://clustertriage.com/en/sample-report/">See the sample reports →</a> Findings report, Follow-up report, Top 5, Root cause analysis and System documentation, from demo customers.</p>
+  <p class="leesnoot"><b>What does a full report look like?</b> <a href="https://clustertriage.com/en/sample-report/">See the sample reports →</a> Findings report, Follow-up report, Top 5, Root cause analysis and System documentation, from the two clusters of demo customer Meridiaan Logistics B.V..</p>
 </div></section>
 
 <section class="section" id="safe"><div class="inner">
