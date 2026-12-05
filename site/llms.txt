@@ -29,4 +29,6 @@ Run by Hans Vredevoort, 40+ years in Microsoft infrastructure, ten years
 ## Related
 
 - [ClusterTriage](https://clustertriage.com/en/) ([NL](https://clustertriage.com/nl/)): year-round assurance for Hyper-V, HCI and Azure Local clusters
+- [ClusterTriage sample reports](https://clustertriage.com/en/sample-report/) ([NL](https://clustertriage.com/nl/voorbeeldrapport/)): the five reports of a ClusterTriage cluster assessment (Findings report, Follow-up report, Top 5, Root cause analysis, System documentation) and how the free triage list differs from the Findings report
+- [ClusterTriage portal demo](https://portal.clustertriage.com/demo/request/): open and download every released report of the demo customers in PDF and Word, in English, Dutch and German; no customer data
 - [ClusterTriage articles](https://clustertriage.com/en/blog/) ([NL](https://clustertriage.com/nl/blog/)): technical articles on Hyper-V, Failover Clustering and Azure Local
