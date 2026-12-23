@@ -26,6 +26,7 @@ Run by Hans Vredevoort, 40+ years in Microsoft infrastructure, ten years
 - [Frequently asked questions](https://clusterdown.com/en/#faq) ([NL](https://clusterdown.com/nl/#vragen)): cost, what the script changes, coverage and next steps
 - When the triage list points at a real problem, the Root cause analysis can be ordered from there
 - [After an incident](https://clusterdown.com/en/after-an-incident/) ([NL](https://clusterdown.com/nl/na-een-storing/)): root cause analysis once triage points at something
+- [ClusterDown on GitHub](https://github.com/trippledutch/ClusterDown): documentation, an example triage list and two PowerShell checklists (first checks when a cluster is down, checks after patching)
 
 ## Related
 
