@@ -10,6 +10,7 @@ ct=$(md5 -q styles/clustertriage.css | cut -c1-8)
 ct2=$(md5 -q styles/clustertriage-v2.css | cut -c1-8)
 incident=$(md5 -q styles/incident.css | cut -c1-8)
 consent=$(md5 -q styles/consent.js | cut -c1-8)
+sections=$(md5 -q styles/sections.js | cut -c1-8)
 fav=$(md5 -q favicon.png | cut -c1-8)
 for f in $(find . -name "*.html"); do
   [ -f "$f" ] || continue
@@ -18,6 +19,7 @@ for f in $(find . -name "*.html"); do
                 s{(styles/clustertriage\.css)(\?v=[0-9a-f]+)?}{\$1?v=$ct}g; \
                 s{(styles/incident\.css)(\?v=[0-9a-f]+)?}{\$1?v=$incident}g; \
                 s{(styles/consent\.js)(\?v=[0-9a-f]+)?}{\$1?v=$consent}g; \
+                s{(styles/sections\.js)(\?v=[0-9a-f]+)?}{\$1?v=$sections}g; \
                 s{(favicon\.png)(\?v=[0-9a-f]+)?}{\$1?v=$fav}g" "$f"
 done
-echo "site.css=$site clustertriage.css=$ct clustertriage-v2.css=$ct2 incident.css=$incident consent.js=$consent favicon.png=$fav"
+echo "site.css=$site clustertriage.css=$ct clustertriage-v2.css=$ct2 incident.css=$incident consent.js=$consent sections.js=$sections favicon.png=$fav"
