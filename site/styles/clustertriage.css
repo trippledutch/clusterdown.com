@@ -125,6 +125,9 @@
 .ct-footer-brand b{display:block;color:var(--surface);font-size:20px}
 .ct-footer-brand b span{color:var(--band-accent)}
 .ct-footer-brand p{font-size:12px;max-width:34ch}
+.ct-footer-contact{font-style:normal;margin-top:16px}
+.ct-footer-contact a{width:fit-content;color:#FFFFFF}
+.ct-footer-contact a:hover{color:var(--band-accent)}
 .ct-footer-bottom{max-width:var(--max);margin:38px auto 0;padding-top:18px;border-top:1px solid var(--band-rule);font-family:var(--mono);font-size:9px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--band-faint)}
 
 /* Language switch */
